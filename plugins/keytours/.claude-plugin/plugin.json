@@ -1,7 +1,7 @@
 {
   "name": "keytours",
   "displayName": "Keytours",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Discover, personalize and plan extraordinary journeys worldwide with Keytours Vacations. Explore luxury hotels, private tours, activities, flights, trains, transfers, cruises and multi-destination vacations with live availability and prices, all in one conversation, and save your trip plan to your Keytours account to complete payment and confirmation in KeyPal. Powered by KeyBrain.",
   "author": {
     "name": "Keytours Vacations",
@@ -11,7 +11,7 @@
   "homepage": "https://www.keytours.com/",
   "repository": "https://github.com/KeytoursVacations/KeytoursChatPlugin",
   "license": "SEE LICENSE IN LICENSE",
-  "icon": "./assets/keytours-vacations-logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://www.keytours.com/sp/keytours-connector-for-claude",
   "supportUrl": "https://www.keytours.com/sp/contact-us",
   "privacyPolicyUrl": "https://www.keytours.com/sp/privacy-policy",

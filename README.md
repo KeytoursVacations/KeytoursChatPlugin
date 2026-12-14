@@ -31,7 +31,7 @@ plugins/keytours/
   .claude-plugin/plugin.json               Plugin manifest
   .mcp.json                                Keytours MCP server connection
   skills/plan/SKILL.md                     Travel planning skill
-  assets/keytours-vacations-logo.png       Plugin icon
+  .claude-plugin/icon.png                  Plugin icon
 ```
 
 ## Privacy and terms
